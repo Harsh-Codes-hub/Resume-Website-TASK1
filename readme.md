@@ -1,4 +1,4 @@
-# Harsh Gajrani - Resume Website
+# Resume Website
 
 A personal resume-style website showcasing my skills, education, projects, and contact information. Built with HTML and CSS, this project demonstrates basic web design, layout, and typography.
 
