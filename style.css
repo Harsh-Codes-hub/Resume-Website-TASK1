@@ -141,12 +141,8 @@ section > p {
   color: var(--black);
 }
 
-footer {
-  height: 5vh;
-}
-
 footer > h4 {
-  padding-top: 1.3vh;
+  padding: 3vh;
   text-transform: uppercase;
   font-family: var(--body);
   letter-spacing: 0.5px;
