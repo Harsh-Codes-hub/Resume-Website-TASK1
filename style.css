@@ -1,3 +1,24 @@
+@font-face {
+    font-family: Montserrat;
+    src: url('./Montserrat-VariableFont_wght.woff2');
+}
+@font-face {
+    font-family: OpenSans;
+    src: url('./OpenSans-VariableFont_wdth\,wght.woff2');
+}
+
+:root {
+    --dark: #1a2434;
+    --white-bg1: #f6f8fa;
+    --white-bg2: #ffffff;
+    --blue: #daf0ff;
+    --yellow: #fef0bf;
+    --purple: #ebe6fe;
+    --green: #d7fce3;
+    --prime: 'Montserrat', 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    --body: 'OpenSans', 'Arial Narrow', Arial, sans-serif;
+}
+
 * {
     margin: 0;
     padding: 0;
@@ -8,3 +29,4 @@ html, body {
     height: 100%;
     width: 100%;
 }
+
